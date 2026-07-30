@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Product Details - Management System</title>
+    <!-- ✅ CSS path: ../css/style.css -->
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+    <div class="container">
+
+        <!-- ====== HEADER ====== -->
+        <header class="header">
+            <div class="logo">
+                <h1>📦 Product Management System</h1>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-nav" onclick="window.location.href='../index.html'">Product List</button>
+                <button class="btn-nav" onclick="window.location.href='add-product.html'">+ Add Product</button>
+            </div>
+        </header>
+
+        <!-- ====== MAIN CONTENT ====== -->
+        <div class="main-card">
+
+            <div class="list-header">
+                <h2>📄 Product Details</h2>
+                <button class="btn-back" onclick="window.location.href='../index.html'">← Back to List</button>
+            </div>
+
+            <div id="loadingDetail" class="msg-loading">⏳ Loading product details...</div>
+            <div id="errorDetail" class="msg-error" style="display:none;">❌ Product not found!</div>
+
+            <div id="productDetail" class="detail-container" style="display:none;">
+
+                <div class="detail-card">
+
+                    <div class="detail-header">
+                        <h2 id="detailName">Product Name</h2>
+                        <div class="detail-actions">
+                            <button class="btn-edit" onclick="editProduct()">✏️ Edit</button>
+                            <button class="btn-delete" onclick="deleteProduct()">🗑️ Delete</button>
+                        </div>
+                    </div>
+
+                    <div class="detail-body">
+
+                        <div class="detail-row">
+                            <span class="detail-label">ID</span>
+                            <span id="detailId" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Category</span>
+                            <span id="detailCategory" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Price (₹)</span>
+                            <span id="detailPrice" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Stock</span>
+                            <span id="detailStock" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Description</span>
+                            <span id="detailDescription" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Created At</span>
+                            <span id="detailCreatedAt" class="detail-value">-</span>
+                        </div>
+
+                        <div class="detail-row">
+                            <span class="detail-label">Updated At</span>
+                            <span id="detailUpdatedAt" class="detail-value">-</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            <p>GOOD LUCK!</p>
+        </footer>
+
+    </div>
+
+    <!-- ✅ JS path: ../js/app.js -->
+    <script src="../js/app.js"></script>
+</body>
+</html>
